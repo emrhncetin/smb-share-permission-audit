@@ -1,0 +1,13 @@
+$ smbclient -L //192.168.111.137 -N
+smbXcli_negprot_smb1_done: No compatible protocol selected by server.
+
+        Sharename       Type      Comment
+        ---------       ----      -------
+        print$          Disk      Printer Drivers
+        public          Disk      Herkese acik paylasim
+        arsiv           Disk      Arsiv
+        ozel            Disk      Sadece smbgrup icin
+        IPC$            IPC       IPC Service (smb-server server (Samba, Ubuntu))
+Reconnecting with SMB1 for workgroup listing.
+Protocol negotiation to server 192.168.111.137 (for a protocol between LANMAN1 and NT1) failed: NT_STATUS_INVALID_NETWORK_RESPONSE
+Unable to connect with SMB1 -- no workgroup available

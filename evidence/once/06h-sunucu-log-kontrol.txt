@@ -1,0 +1,7 @@
+smbadmin@smb-server:~$ sudo tail -n 20 /var/log/samba/log.192.168.111.132
+[2026/12/05 15:23:43.914495,  0] source3/smbd/smb2_process.c:115(read_packet_remainder)
+  read_fd_with_timeout failed for client 192.168.111.132 read error = NT_STATUS_END_OF_FILE.
+[2026/12/05 15:23:43.929943,  0] source3/smbd/smb2_process.c:916(smbd_smb2_server_connection_read_handler)
+  smbd_smb2_server_connection_read_handler: Invalid message type 128
+
+(Adım 6'daki 16:04–16:08 UTC arası yükleme/indirme/silme işlemlerinin hiçbiri loglanmamış.)

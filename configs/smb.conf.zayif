@@ -1,0 +1,60 @@
+# smb.conf.zayif
+# Bilerek GÜVENSİZ bırakılmış Samba yapılandırması (laboratuvar - düzeltme öncesi).
+# Kaynak: `testparm -s` çıktısı (yalnızca varsayılandan farklı ayarlar gösterilir).
+# Sunucu: smb-server (Ubuntu 26.04.1 LTS, Samba 4.23.6)
+# UYARI: Bu yapılandırmayı gerçek bir sistemde KULLANMAYIN.
+
+# Global parameters
+[global]
+	disable netbios = Yes
+	log file = /var/log/samba/log.%m
+	logging = file
+	map to guest = Bad User
+	max log size = 1000
+	obey pam restrictions = Yes
+	pam password change = Yes
+	panic action = /usr/share/samba/panic-action %d
+	passwd chat = *Enter\snew\s*\spassword:* %n\n *Retype\snew\s*\spassword:* %n\n *password\supdated\ssuccessfully* .
+	passwd program = /usr/bin/passwd %u
+	server role = standalone server
+	server string = %h server (Samba, Ubuntu)
+	unix password sync = Yes
+	usershare allow guests = Yes
+	idmap config * : backend = tdb
+
+
+[printers]
+	browseable = No
+	comment = All Printers
+	create mask = 0700
+	path = /var/tmp
+	printable = Yes
+
+
+[print$]
+	comment = Printer Drivers
+	path = /var/lib/samba/printers
+
+
+# ZAYIF: anonim okuma + yazma, yeni dosyalar herkese açık
+[public]
+	comment = Herkese acik paylasim
+	create mask = 0777
+	directory mask = 0777
+	guest ok = Yes
+	path = /srv/samba/public
+	read only = No
+
+
+# ZAYIF: anonim okuma (bilgi sızıntısı)
+[arsiv]
+	comment = Arsiv
+	guest ok = Yes
+	path = /srv/samba/arsiv
+
+
+# ZAYIF: valid users tanımlı değil -> kimliği doğrulanan herkes yazabilir
+[ozel]
+	comment = Sadece smbgrup icin
+	path = /srv/samba/ozel
+	read only = No

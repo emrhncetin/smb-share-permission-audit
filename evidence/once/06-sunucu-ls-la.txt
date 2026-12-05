@@ -1,0 +1,15 @@
+smbadmin@smb-server:~$ ls -la /srv/samba/public /srv/samba/ozel
+/srv/samba/ozel:
+total 20
+drwxrwxrwx  2 root     root     4096 Dec  5 16:04 .
+drwxr-xr-x  5 root     root     4096 Dec  5 15:29 ..
+-rw-r--r--  1 root     root       39 Dec  5 15:29 proje_notu_SAHTE.txt
+-rwxr--r--+ 1 smbuser1 smbuser1   75 Dec  5 16:04 test_smbuser1.txt
+-rwxr--r--+ 1 smbuser2 smbuser2   75 Dec  5 16:04 test_smbuser2.txt
+
+/srv/samba/public:
+total 16
+drwxrwxrwx  2 root   root    4096 Dec  5 16:04 .
+drwxr-xr-x  5 root   root    4096 Dec  5 15:29 ..
+-rw-r--r--  1 root   root      38 Dec  5 15:29 ornek.txt
+-rwxrw-rw-+ 1 nobody nogroup   73 Dec  5 16:04 test_anonim.txt

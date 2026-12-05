@@ -1,0 +1,3 @@
+$ smbclient //192.168.111.137/arsiv -N -c 'get musteri_listesi_SAHTE.txt; put test_anonim.txt'
+getting file \musteri_listesi_SAHTE.txt of size 49 as musteri_listesi_SAHTE.txt (5.3 KiloBytes/sec) (average 5.3 KiloBytes/sec)
+NT_STATUS_ACCESS_DENIED opening remote file \test_anonim.txt

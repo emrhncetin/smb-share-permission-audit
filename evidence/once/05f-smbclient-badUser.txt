@@ -1,0 +1,6 @@
+$ smbclient //192.168.111.137/public -U 'boyleBirKullaniciYok%rastgele123' -c 'ls'
+  .                                   D        0  Sat Dec  5 10:40:53 2026
+  ..                                  D        0  Sat Dec  5 10:40:53 2026
+  ornek.txt                           N       38  Sat Dec  5 10:29:37 2026
+
+                10218772 blocks of size 1024. 4439944 blocks available

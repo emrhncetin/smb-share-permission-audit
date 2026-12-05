@@ -1,0 +1,8 @@
+$ smbclient //192.168.111.137/ozel -U smbuser2 -c 'rm test_smbuser1.txt; ls'
+Password for [WORKGROUP\smbuser2]:
+  .                                   D        0  Sat Dec  5 11:08:35 2026
+  ..                                  D        0  Sat Dec  5 11:08:35 2026
+  test_smbuser2.txt                   A       75  Sat Dec  5 11:04:48 2026
+  proje_notu_SAHTE.txt                N       39  Sat Dec  5 10:29:52 2026
+
+                10218772 blocks of size 1024. 4439928 blocks available

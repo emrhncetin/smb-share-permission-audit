@@ -1,0 +1,14 @@
+$ smbmap -H 192.168.111.137
+(SMBMap v1.10.7 – banner ve ilerleme animasyonu satırları okunabilirlik için çıkarıldı)
+
+[*] Detected 1 hosts serving SMB
+[*] Established 1 SMB connections(s) and 0 authenticated session(s)
+[+] IP: 192.168.111.137:445     Name: 192.168.111.137           Status: NULL Session
+        Disk                                                    Permissions     Comment
+        ----                                                    -----------     -------
+        print$                                                  NO ACCESS       Printer Drivers
+        public                                                  READ, WRITE     Herkese acik paylasim
+        arsiv                                                   READ ONLY       Arsiv
+        ozel                                                    NO ACCESS       Sadece smbgrup icin
+        IPC$                                                    NO ACCESS       IPC Service (smb-server server (Samba, Ubuntu))
+[*] Closed 1 connections

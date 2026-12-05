@@ -1,0 +1,63 @@
+# smb.conf.guvenli
+# Sıkılaştırılmış Samba yapılandırması (laboratuvar - düzeltme SONRASI).
+# Kaynak: `testparm -s` çıktısı (yalnızca varsayılandan farklı ayarlar gösterilir).
+# Sunucu: smb-server (Ubuntu 26.04.1 LTS, Samba 4.23.6)
+#
+# Varsayılan olduğu için testparm'da GÖRÜNMEYEN ama yazılan ayarlar:
+#   map to guest = never            (Samba 4 varsayılanı)
+#   usershare allow guests = no
+#   ntlm auth = ntlmv2-only
+#   guest ok = no, read only = yes  (paylaşım varsayılanları)
+# Not: smb.conf'a `server signing = mandatory` ve `smb ports = 445` yazıldı;
+#      testparm bunları güncel adlarıyla gösteriyor (required / server smb transports).
+
+# Global parameters
+[global]
+	disable netbios = Yes
+	disable spoolss = Yes
+	load printers = No
+	log file = /var/log/samba/log.%m
+	logging = file
+	max log size = 1000
+	printcap name = /dev/null
+	restrict anonymous = 2
+	server min protocol = SMB3
+	server role = standalone server
+	server signing = required
+	server smb transports = 445
+	server string = Dosya Sunucusu
+	full_audit:priority = notice
+	full_audit:facility = local5
+	full_audit:failure = connect openat unlinkat
+	full_audit:success = connect openat unlinkat renameat mkdirat
+	full_audit:prefix = %u|%I|%S
+	idmap config * : backend = tdb
+	hosts allow = 192.168.111.0/24 127.0.0.1
+	hosts deny = ALL
+	printing = bsd
+	vfs objects = full_audit
+
+
+[public]
+	comment = Ortak alan
+	create mask = 0664
+	directory mask = 0775
+	path = /srv/samba/public
+	valid users = @smbgrup smbuser2
+	write list = @smbgrup
+
+
+[arsiv]
+	comment = Arsiv
+	path = /srv/samba/arsiv
+	valid users = @smbgrup smbuser2
+
+
+[ozel]
+	comment = Proje alani
+	create mask = 0660
+	directory mask = 0770
+	force group = smbgrup
+	path = /srv/samba/ozel
+	read only = No
+	valid users = @smbgrup

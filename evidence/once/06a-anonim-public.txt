@@ -1,0 +1,8 @@
+$ smbclient //192.168.111.137/public -N -c 'put test_anonim.txt; ls'
+putting file test_anonim.txt as \test_anonim.txt (2.6 kB/s) (average 2.6 kB/s)
+  .                                   D        0  Sat Dec  5 11:04:24 2026
+  ..                                  D        0  Sat Dec  5 11:04:24 2026
+  ornek.txt                           N       38  Sat Dec  5 10:29:37 2026
+  test_anonim.txt                     A       73  Sat Dec  5 11:04:24 2026
+
+                10218772 blocks of size 1024. 4439932 blocks available
