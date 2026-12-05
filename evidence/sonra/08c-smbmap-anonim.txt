@@ -1,0 +1,7 @@
+$ smbmap -H 192.168.111.137
+(SMBMap v1.10.7 – banner ve ilerleme animasyonu satırları okunabilirlik için çıkarıldı)
+
+[*] Detected 1 hosts serving SMB
+[*] Established 1 SMB connections(s) and 0 authenticated session(s)
+[*] Closed 1 connections
+[!] Access denied on 192.168.111.137, no fun for you...

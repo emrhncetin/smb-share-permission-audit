@@ -1,0 +1,31 @@
+smbadmin@smb-server:~$ sudo tail -n 30 /var/log/samba/log.192.168.111.132
+[2026/12/05 16:18:37.431447,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[] at [Sat, 05 Dec 2026 16:18:37.431355 UTC] with [(null)] status [NT_STATUS_OK] workstation [] remote host [ipv4:192.168.111.132:39118] became [SMB-SERVER]\[nobody] [S-1-5-21-1780189931-2508867795-567288015-501]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:18:47.326369,  2] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[boyleBirKullaniciYok] at [Sat, 05 Dec 2026 16:18:47.326323 UTC] with [NTLMv2] status [NT_STATUS_NO_SUCH_USER] workstation [KALI] remote host [ipv4:192.168.111.132:40776] mapped to [WORKGROUP]\[boyleBirKullaniciYok]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:18:52.690170,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[] at [Sat, 05 Dec 2026 16:18:52.690115 UTC] with [No-Password] status [NT_STATUS_OK] workstation [KALI] remote host [ipv4:192.168.111.132:51188] became [SMB-SERVER]\[nobody] [S-1-5-21-1780189931-2508867795-567288015-501]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:18:59.013447,  0] source3/smbd/smbXsrv_session.c:2142(smbXsrv_session_disconnect_xconn)
+  smbXsrv_session_disconnect_xconn: empty session_table, nothing to do.
+[2026/12/05 16:18:59.019309,  0] source3/smbd/smbXsrv_session.c:2142(smbXsrv_session_disconnect_xconn)
+  smbXsrv_session_disconnect_xconn: empty session_table, nothing to do.
+[2026/12/05 16:18:59.025941,  0] source3/smbd/smbXsrv_session.c:2142(smbXsrv_session_disconnect_xconn)
+  smbXsrv_session_disconnect_xconn: empty session_table, nothing to do.
+[2026/12/05 16:19:00.028440,  0] source3/smbd/smbXsrv_session.c:2142(smbXsrv_session_disconnect_xconn)
+  smbXsrv_session_disconnect_xconn: empty session_table, nothing to do.
+[2026/12/05 16:19:19.814176,  2] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[kali] at [Sat, 05 Dec 2026 16:19:19.814114 UTC] with [No-Password] status [NT_STATUS_NO_SUCH_USER] workstation [KALI] remote host [ipv4:192.168.111.132:49524] mapped to [WORKGROUP]\[kali]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:19.815665,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user []\[] at [Sat, 05 Dec 2026 16:19:19.815642 UTC] with [No-Password] status [NT_STATUS_OK] workstation [] remote host [ipv4:192.168.111.132:49524] became [SMB-SERVER]\[nobody] [S-1-5-21-1780189931-2508867795-567288015-501]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:23.140848,  2] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[kali] at [Sat, 05 Dec 2026 16:19:23.140801 UTC] with [No-Password] status [NT_STATUS_NO_SUCH_USER] workstation [KALI] remote host [ipv4:192.168.111.132:49526] mapped to [WORKGROUP]\[kali]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:23.142346,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user []\[] at [Sat, 05 Dec 2026 16:19:23.142323 UTC] with [No-Password] status [NT_STATUS_OK] workstation [] remote host [ipv4:192.168.111.132:49526] became [SMB-SERVER]\[nobody] [S-1-5-21-1780189931-2508867795-567288015-501]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:32.535260,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[smbuser2] at [Sat, 05 Dec 2026 16:19:32.535208 UTC] with [NTLMv2] status [NT_STATUS_OK] workstation [KALI] remote host [ipv4:192.168.111.132:49538] became [SMB-SERVER]\[smbuser2] [S-1-5-21-1780189931-2508867795-567288015-1001]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:39.139486,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[smbuser2] at [Sat, 05 Dec 2026 16:19:39.139433 UTC] with [NTLMv2] status [NT_STATUS_OK] workstation [KALI] remote host [ipv4:192.168.111.132:41138] became [SMB-SERVER]\[smbuser2] [S-1-5-21-1780189931-2508867795-567288015-1001]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:46.507499,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[smbuser1] at [Sat, 05 Dec 2026 16:19:46.507457 UTC] with [NTLMv2] status [NT_STATUS_OK] workstation [KALI] remote host [ipv4:192.168.111.132:41146] became [SMB-SERVER]\[smbuser1] [S-1-5-21-1780189931-2508867795-567288015-1000]. local host [ipv4:192.168.111.137:445] 
+[2026/12/05 16:19:53.665321,  3] auth/auth_log.c:860(log_authentication_event_human_readable)
+  Auth: [SMB2,(null)] user [WORKGROUP]\[smbuser1] at [Sat, 05 Dec 2026 16:19:53.665290 UTC] with [NTLMv2] status [NT_STATUS_OK] workstation [KALI] remote host [ipv4:192.168.111.132:58114] became [SMB-SERVER]\[smbuser1] [S-1-5-21-1780189931-2508867795-567288015-1000]. local host [ipv4:192.168.111.137:445] 

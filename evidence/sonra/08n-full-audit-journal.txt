@@ -1,0 +1,44 @@
+smbadmin@smb-server:~$ sudo journalctl -t smbd_audit --since "15 min ago"
+(Not: journalctl çıktısı terminal genişliğinde kırpıldı; ">" ile biten satırlar devam ediyor.)
+Dec 05 16:19:32 smb-server smbd_audit[19302]: smbuser2|192.168.111.132|IPC_|connect|ok|IPC$
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|IPC_|connect|ok|IPC$
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|connect|ok|public
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|ok|r|/srv/samba/public/ornek>
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|ok|r|/srv/samba/public/ornek>
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|fail (No such file or direct>
+Dec 05 16:19:39 smb-server smbd_audit[19303]: smbuser2|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|IPC_|connect|ok|IPC$
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|connect|ok|ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel/proje_not>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel/proje_not>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|fail (No such file or director>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|w|/srv/samba/ozel/test_smbu>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel/test_smbu>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel/proje_not>
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:46 smb-server smbd_audit[19305]: smbuser1|192.168.111.132|ozel|openat|ok|r|/srv/samba/ozel
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|IPC_|connect|ok|IPC$
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|connect|ok|public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|fail (No such file or direct>
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|w|/srv/samba/public/test_>
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public/ornek>
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public/test_>
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public
+Dec 05 16:19:53 smb-server smbd_audit[19307]: smbuser1|192.168.111.132|public|openat|ok|r|/srv/samba/public

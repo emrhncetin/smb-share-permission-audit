@@ -1,0 +1,12 @@
+$ nmap -sV -p 139,445 192.168.111.137
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-05 11:18 -0500
+Nmap scan report for 192.168.111.137
+Host is up (0.00095s latency).
+
+PORT    STATE  SERVICE     VERSION
+139/tcp closed netbios-ssn
+445/tcp open   netbios-ssn Samba smbd 4
+MAC Address: 00:0C:29:88:4D:25 (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 7.36 seconds

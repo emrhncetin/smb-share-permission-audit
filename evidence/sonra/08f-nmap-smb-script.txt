@@ -1,0 +1,18 @@
+$ nmap -p 445 --script smb-protocols,smb2-security-mode 192.168.111.137
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-05 11:18 -0500
+Nmap scan report for 192.168.111.137
+Host is up (0.00030s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+MAC Address: 00:0C:29:88:4D:25 (VMware)
+
+Host script results:
+| smb-protocols: 
+|   dialects: 
+|_    3.1.1
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+Nmap done: 1 IP address (1 host up) scanned in 1.71 seconds
